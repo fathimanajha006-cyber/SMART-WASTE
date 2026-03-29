@@ -1,0 +1,57 @@
+# ♻️ Smart Waste Segregation Assistant - Git Ignore List
+
+# 🔑 Secrets & Privacy
+.env
+.env.*
+*.key
+token.json
+secrets.json
+
+# 🐍 Python & Backend
+**/venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 📦 Node & Frontend
+**/node_modules/
+**/dist/
+.eslintcache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 🗺️ Maps & Cache
+backend/recycling_cache.json
+backend/db.json
+
+# 🖥️ IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
